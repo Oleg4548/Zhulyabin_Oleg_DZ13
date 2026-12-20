@@ -1,0 +1,29 @@
+Режим: Учебный mock (синтетические данные)
+HTTP: 200
+Хэш: 44d88612fea8a8f36de82e1278abb02f
+malicious: 42
+suspicious: 1
+harmless: 0
+undetected: 20
+JSON-ответ:
+{
+  "data": {
+    "type": "file",
+    "id": "44d88612fea8a8f36de82e1278abb02f",
+    "attributes": {
+      "last_analysis_stats": {
+        "malicious": 42,
+        "suspicious": 1,
+        "harmless": 0,
+        "undetected": 20,
+        "timeout": 0
+      }
+    }
+  },
+  "meta": {
+    "mode": "demo",
+    "synthetic": true,
+    "note": "Учебные значения, не результат реального VirusTotal."
+  }
+}
+Сохранено: vt_response_demo.json
